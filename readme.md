@@ -20,6 +20,10 @@ A modern responsive fashion landing page built using **HTML** and **Tailwind CSS
 
 ---
 
+[live@]( https://jishnusmanoj2004-gif.github.io/trend/)
+
+![ss3](./gpk.png)
+
 ## 🛠 Technologies Used
 
 - HTML5
