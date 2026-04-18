@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- google fonds -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- tailwind css -->
+    <script src="https://cdn.tailwindcss.com"></script>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awsome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+      />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              myFont: ["Orbitron", "sans-serif"],
+              poppins: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body>
+    <main class="overflow-hidden h-screen">
+      <nav class="bg-white h-30 flex justify-between items-center px-8 px-10 lg:px-24">
+        <div><img src="logo.png" alt="logo" /></div>
+        <div class=" flex items-center px-64 gap-6">
+          <ul class="hidden lg:flex gap-6 text-align text-xl">
+            <li class="cursor-pointer hover:text-red-200 hover:underline decorate-black underline-offset-4 font-myFont font-bold">HOME</li>
+            <li class="cursor-pointer hover:text-red-200 hover:underline decorate-black underline-offset-4 font-myFont font-bold">MALE</li>
+            <li class="cursor-pointer hover:text-red-200 hover:underline decorate-black underline-offset-4 font-myFont font-bold">FEMALE</li>
+            <li class="cursor-pointer hover:text-red-200 hover:underline decorate-black underline-offset-4 font-myFont font-bold">FAQ</li>
+            <li class="cursor-pointer hover:text-red-200 hover:underline decorate-black underline-offset-4 font-myFont font-bold">ABOUT</li>
+        </ul>
+        </div>
+        <div>
+           <i class=" py-16 fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0)"></i>
+        <button class="border-2 border-black px-6 rounded-md font-bold font-poppins">Search</button>
+        </div>
+      
+      </nav>
+
+      <section
+        class="flex flex-col lg:flex-row justify-between items-center px-24 border-2 h-[800px]">
+        <!-- left -->
+        <div class="lg:w-1/4">
+          <div class="relative w-[500px] h-[650px]">
+            <!-- 2nd image -->
+            <img
+              src="squares.png"
+              alt="img"
+              class="absolute top-60 left-40 z-10"
+              width="750px"
+            />
+            <!-- 1st image -->
+            <img
+              src="Image.png"
+              alt="img"
+              class="absolute top-0 left-0 z-20 opacity-100"
+            />
+          </div>
+        </div>
+
+        <!-- right -->
+        <div class="lg:w-3/4 flex justify-center">
+          <div class="flex flex-col gap-6 justify-center items-center">
+             <div class="flex justify-between gap-6">
+          <img src="globe.png" alt="">
+          <img src="star.png" alt="">
+         </div>
+            <h1 class="font-myFont font-bold text-center">
+              WHATS TREND IN 2026
+            </h1>
+            <p class="w-[700px] text-center font-poppins">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias
+              eveniet, hic saepe suscipit magnam, atque eaque tempora rem
+              ducimus obcaecati omnis dolorem corrupti fuga quos perferendis, et
+              quis debitis numquam cum minima quasi expedita eius repellendus!
+              Nemo, quos nihil quibusdam error recusandae deserunt illum illo
+              accusamus deleniti, soluta magni suscipit.
+            </p>
+            <DIV class="flex gap-6">
+              <button
+              class="flex border-8 px-6 py-2 rounded-sm font-myFont font-bold">
+              EMAIL ID </button>
+              <button class="border-8 bg-black-500 px-6 py-2 rounded-sm font-myFont font-bold">JOIN NOW</button>
+            </DIV>
+            <div class="font-myFont font-bold">CONTACT US</div>
+            <DIV class="flex gap-6">
+              <img src="Group.png" alt="">
+              <img src="Group (1).png" alt="">
+              <img src="Group (2).png" alt="">
+              <img src="Group (3).png" alt="">
+            </DIV>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

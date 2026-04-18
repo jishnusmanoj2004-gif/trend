@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Sekuya&display=swap"
+      rel="stylesheet"
+    />
+    <!-- tailwind cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              bitCount: ["Bitcount Grid Double", "system-ui"],
+              sukia:["Sekuya", "system-ui"]
+            },
+            colors: {
+              myBlue: "#1DA1F2",
+              myYellow: "#FF9900",
+            },
+          },    
+        },
+      };
+    </script>
+    <title>Google Fonts</title>
+  </head>
+  <body>
+    <div class="text-5xl">
+      <h1>ZAREEL</h1>
+      <h1 class="font-bitCount text-myBlue">ZAREEL</h1>
+      <h1 class="font-sukia text-myYellow">ZAREEL</h1>
+    </div>
+  </body>
+</html>
